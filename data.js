@@ -373,6 +373,21 @@ window.PORTFOLIO_DATA = {
         "First-principles walkthrough introducing non-technical users to spatial computing and VR.",
     },
   ],
+  featuredReel: {
+    // Paste your 11-character YouTube video ID once your custom 60s reel is uploaded (e.g. "AbCdEfGhIjK")
+    videoId: null,
+    playlistId: "PLOWlEYxMeTJIV6b9arawV7gg7YHWdTIr8",
+    eyebrow: "Featured Showreel · Embedded YouTube",
+    title: "60-Second Portfolio Reel — AI Platforms, GPUs, Red Bull Racing & Real-Time 3D",
+    summary:
+      "Embedded YouTube showcase spanning AI developer platforms, distributed model training, CloudWorld Red Bull Racing demos, Kubernetes modernization, and Unreal Engine 5.",
+    highlights: [
+      "AI Platforms & 50+ Customer POCs",
+      "Distributed Training & NVIDIA NIM",
+      "Oracle Red Bull Racing Trackside & CloudWorld",
+      "Kubernetes Modernization & Unreal Engine 5",
+    ],
+  },
   videos: [
     {
       id: "JmC63IGMMIg",
@@ -441,6 +456,7 @@ window.PORTFOLIO_DATA = {
       company: "Oracle",
       role: "Developer Relations Lead, OCI Application Development",
       highlights: [
+        "Built the Oracle AI Solutions page featuring 50+ proof-of-concept architectures grounded in real customer implementations.",
         "Led developer enablement for OCI application development, building cloud-native and AI demos and feeding developer requirements directly into Product planning.",
       ],
     },

@@ -214,6 +214,40 @@
     });
   }
 
+  function renderFeaturedReel() {
+    const panel = document.getElementById("featured-reel");
+    const reel = data.featuredReel;
+    if (!panel || !reel) return;
+
+    const wrap = el("div", "reel-frame-wrap");
+    const iframe = document.createElement("iframe");
+    iframe.className = "reel-iframe";
+    iframe.src = reel.videoId
+      ? `https://www.youtube-nocookie.com/embed/${reel.videoId}?rel=0&modestbranding=1`
+      : `https://www.youtube-nocookie.com/embed/videoseries?list=${reel.playlistId}&rel=0&modestbranding=1`;
+    iframe.title = reel.title;
+    iframe.loading = "lazy";
+    iframe.allow =
+      "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
+    iframe.referrerPolicy = "strict-origin-when-cross-origin";
+    iframe.allowFullscreen = true;
+    wrap.appendChild(iframe);
+
+    const content = el("div", "reel-content");
+    content.append(
+      el("p", "section-kicker", reel.eyebrow),
+      el("h3", "", reel.title),
+      el("p", "", reel.summary)
+    );
+    if (Array.isArray(reel.highlights)) {
+      const ul = el("ul", "reel-list");
+      reel.highlights.forEach((h) => ul.appendChild(el("li", "", h)));
+      content.appendChild(ul);
+    }
+
+    panel.replaceChildren(wrap, content);
+  }
+
   function renderVideos() {
     const grid = document.getElementById("video-grid");
     if (!grid || !Array.isArray(data.videos)) return;
@@ -264,6 +298,7 @@
   renderMetrics();
   renderFeatured();
   renderRepositories();
+  renderFeaturedReel();
   renderVideos();
   renderArticles();
   initArticleControls();
