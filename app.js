@@ -254,13 +254,16 @@
       const card = el("article", "video-card");
 
       const thumbLink = externalLink(video.url, "video-thumb-wrap");
-      thumbLink.setAttribute("aria-label", `Watch ${video.title} on YouTube`);
+      thumbLink.setAttribute(
+        "aria-label",
+        video.thumbnailUrl ? `Open ${video.title}` : `Watch ${video.title} on YouTube`
+      );
       const img = document.createElement("img");
       img.className = "video-thumb";
-      img.src = `https://i.ytimg.com/vi/${video.id}/hqdefault.jpg`;
-      img.alt = `${video.title} video thumbnail`;
+      img.src = video.thumbnailUrl || `https://i.ytimg.com/vi/${video.id}/hqdefault.jpg`;
+      img.alt = `${video.title} preview`;
       img.loading = "lazy";
-      const badge = el("span", "video-play-badge", "▶ Watch");
+      const badge = el("span", "video-play-badge", video.badge || "▶ Watch");
       thumbLink.append(img, badge);
 
       const body = el("div", "video-body");

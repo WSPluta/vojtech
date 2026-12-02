@@ -377,9 +377,28 @@ window.PORTFOLIO_DATA = {
     // Paste your 11-character YouTube video ID once your custom 60s reel is uploaded (e.g. "AbCdEfGhIjK")
     videoId: null,
     playlistId: "PLOWlEYxMeTJIV6b9arawV7gg7YHWdTIr8",
-    title: "Some examples of my work",
+    title: "Examples of my work",
   },
   videos: [
+    {
+      id: "qq2Hm4XNRgI",
+      title: "How to Decide What Your AI Agent Should Remember",
+      channel: "AI Engineer",
+      date: "Talk",
+      tag: "Agent Memory",
+      badge: "▶ Watch",
+      url: "https://www.youtube.com/watch?v=qq2Hm4XNRgI",
+    },
+    {
+      id: null,
+      thumbnailUrl: "https://www.oracle.com/a/ocom/img/social-og-ai-1200x628.jpg",
+      title: "Build a Multiagent RAG System with A2A Protocol and LangChain",
+      channel: "Oracle AI Solutions",
+      date: "Solution",
+      tag: "Multi-Agent · A2A",
+      badge: "Read guide →",
+      url: "https://www.oracle.com/artificial-intelligence/multiagent-rag-system-with-agent2agent/",
+    },
     {
       id: "JmC63IGMMIg",
       title: "Oracle Code Assist — Build Applications Faster with AI",
@@ -411,22 +430,6 @@ window.PORTFOLIO_DATA = {
       date: "Jan 2024",
       tag: "Kubernetes & DevOps",
       url: "https://www.youtube.com/watch?v=6VSTHec54cQ&list=PLOWlEYxMeTJIV6b9arawV7gg7YHWdTIr8",
-    },
-    {
-      id: "2-mtn02jsI8",
-      title: "Survival Game Demo (Real-Time 3D)",
-      channel: "WS Pluta",
-      date: "Sep 2024",
-      tag: "Real-Time 3D",
-      url: "https://www.youtube.com/watch?v=2-mtn02jsI8&list=PLOWlEYxMeTJIV6b9arawV7gg7YHWdTIr8",
-    },
-    {
-      id: "J75lAPmrElY",
-      title: "CaveRender UE5",
-      channel: "WS Pluta",
-      date: "Sep 2022",
-      tag: "Unreal Engine 5",
-      url: "https://www.youtube.com/watch?v=J75lAPmrElY&list=PLOWlEYxMeTJIV6b9arawV7gg7YHWdTIr8",
     },
   ],
   timeline: [
