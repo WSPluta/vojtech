@@ -377,16 +377,7 @@ window.PORTFOLIO_DATA = {
     // Paste your 11-character YouTube video ID once your custom 60s reel is uploaded (e.g. "AbCdEfGhIjK")
     videoId: null,
     playlistId: "PLOWlEYxMeTJIV6b9arawV7gg7YHWdTIr8",
-    eyebrow: "Featured Showreel · Embedded YouTube",
-    title: "60-Second Portfolio Reel — AI Platforms, GPUs, Red Bull Racing & Real-Time 3D",
-    summary:
-      "Embedded YouTube showcase spanning AI developer platforms, distributed model training, CloudWorld Red Bull Racing demos, Kubernetes modernization, and Unreal Engine 5.",
-    highlights: [
-      "AI Platforms & 50+ Customer POCs",
-      "Distributed Training & NVIDIA NIM",
-      "Oracle Red Bull Racing Trackside & CloudWorld",
-      "Kubernetes Modernization & Unreal Engine 5",
-    ],
+    title: "Some examples of my work",
   },
   videos: [
     {

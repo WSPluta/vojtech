@@ -234,12 +234,10 @@
     wrap.appendChild(iframe);
 
     const content = el("div", "reel-content");
-    content.append(
-      el("p", "section-kicker", reel.eyebrow),
-      el("h3", "", reel.title),
-      el("p", "", reel.summary)
-    );
-    if (Array.isArray(reel.highlights)) {
+    if (reel.eyebrow) content.appendChild(el("p", "section-kicker", reel.eyebrow));
+    content.appendChild(el("h3", "", reel.title));
+    if (reel.summary) content.appendChild(el("p", "", reel.summary));
+    if (Array.isArray(reel.highlights) && reel.highlights.length > 0) {
       const ul = el("ul", "reel-list");
       reel.highlights.forEach((h) => ul.appendChild(el("li", "", h)));
       content.appendChild(ul);
