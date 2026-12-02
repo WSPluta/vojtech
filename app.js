@@ -121,6 +121,7 @@
     if (state.category === "the-new-stack" && article.publication !== "The New Stack") return false;
     if (state.category === "agents" && article.category !== "agents") return false;
     if (state.category === "rag" && article.category !== "rag") return false;
+    if (state.category === "medium" && article.category !== "medium") return false;
     if (!state.query) return true;
     const hay = `${article.title} ${article.summary} ${article.publication} ${article.date}`.toLowerCase();
     return hay.includes(state.query);
@@ -213,6 +214,35 @@
     });
   }
 
+  function renderVideos() {
+    const grid = document.getElementById("video-grid");
+    if (!grid || !Array.isArray(data.videos)) return;
+    grid.replaceChildren();
+    data.videos.forEach((video) => {
+      const card = el("article", "video-card");
+
+      const thumbLink = externalLink(video.url, "video-thumb-wrap");
+      thumbLink.setAttribute("aria-label", `Watch ${video.title} on YouTube`);
+      const img = document.createElement("img");
+      img.className = "video-thumb";
+      img.src = `https://i.ytimg.com/vi/${video.id}/hqdefault.jpg`;
+      img.alt = `${video.title} video thumbnail`;
+      img.loading = "lazy";
+      const badge = el("span", "video-play-badge", "▶ Watch");
+      thumbLink.append(img, badge);
+
+      const body = el("div", "video-body");
+      const meta = el("div", "video-meta");
+      meta.append(el("span", "video-tag", video.tag), el("span", "video-date", video.date));
+      const titleLink = externalLink(video.url, "video-title", video.title);
+      const channel = el("p", "video-channel", video.channel);
+      body.append(meta, titleLink, channel);
+
+      card.append(thumbLink, body);
+      grid.appendChild(card);
+    });
+  }
+
   function refreshLiveGitHubStats() {
     fetch("https://api.github.com/repos/oracle-devrel/oracle-ai-developer-hub")
       .then((res) => (res.ok ? res.json() : null))
@@ -234,6 +264,7 @@
   renderMetrics();
   renderFeatured();
   renderRepositories();
+  renderVideos();
   renderArticles();
   initArticleControls();
   renderTimeline();

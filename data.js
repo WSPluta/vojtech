@@ -11,6 +11,8 @@ window.PORTFOLIO_DATA = {
     oracleYoutube: "https://www.youtube.com/@OracleDevelopers",
     oracleBlogsAuthor: "https://blogs.oracle.com/authors/wojciechpluta/",
     theNewStackAuthor: "https://thenewstack.io/author/wojciech-pluta/",
+    mediumAuthor: "https://medium.com/@wspluta",
+    videoPlaylist: "https://www.youtube.com/playlist?list=PLOWlEYxMeTJIV6b9arawV7gg7YHWdTIr8",
   },
   metrics: [
     {
@@ -279,6 +281,146 @@ window.PORTFOLIO_DATA = {
       isExternal: false,
       summary:
         "Architectural trade-off guide comparing Model Context Protocol (MCP), Agent2Agent (A2A), and standard REST interfaces.",
+    },
+    {
+      title: "Notion AI… it was going so well",
+      url: "https://wspluta.medium.com/notion-ai-it-was-going-so-well-ba1e3aba7d78",
+      date: "Feb 2026",
+      publication: "Medium",
+      category: "medium",
+      isExternal: true,
+      summary:
+        "Candid practitioner review of real-world AI assistant UX, context retention, and reliability limits in daily workflows.",
+    },
+    {
+      title: "From Science Fair to KubeCon 2025",
+      url: "https://wspluta.medium.com/from-science-fair-to-kubecon-2025-f2d2b9b2dc8d",
+      date: "Nov 2025",
+      publication: "Medium",
+      category: "medium",
+      isExternal: true,
+      summary:
+        "Taking a hands-on engineering demo from grassroots prototype to the KubeCon 2025 cloud-native community stage.",
+    },
+    {
+      title: "Nowy rozdział w historii Pixel Streaming: Analiza UE 5.5 i Pixel Streaming2 Plugin [PL]",
+      url: "https://wspluta.medium.com/nowy-rozdzia%C5%82-w-historii-pixel-streaming-analiza-ue-5-5-i-pixel-streaming2-plugin-c288f77b7fc5",
+      date: "Aug 2025",
+      publication: "Medium",
+      category: "medium",
+      isExternal: true,
+      summary:
+        "Technical deep dive (Polish) into Unreal Engine 5.5 and the Pixel Streaming 2 plugin for GPU-accelerated real-time streaming.",
+    },
+    {
+      title: "Nurkowanie w Dynamic Resource Allocation (DRA) z Kubernetes 1.34 [PL]",
+      url: "https://wspluta.medium.com/nurkowanie-w-dynamic-resource-allocation-dra-z-kubernetes-1-34-0f4590f56b88",
+      date: "Aug 2025",
+      publication: "Medium",
+      category: "medium",
+      isExternal: true,
+      summary:
+        "Deep dive (Polish) into Kubernetes 1.34 Dynamic Resource Allocation (DRA) for modern GPU and accelerator scheduling.",
+    },
+    {
+      title: "Converting non techie to VR… 2 years on",
+      url: "https://wspluta.medium.com/converting-non-techie-to-vr-2-years-on-8ceae0079bdb",
+      date: "Mar 2023",
+      publication: "Medium",
+      category: "medium",
+      isExternal: true,
+      summary:
+        "Two-year retrospective on mainstream VR adoption, usability friction, and immersive hardware experiences.",
+    },
+    {
+      title: "Oracle CloudWorld 2022 Roundup — Immersive Tech in the DevNucleus",
+      url: "https://medium.com/oracledevs/oracle-cloudworld-2022-roundup-immersive-tech-in-the-devnucleus-e63ef58e2f48",
+      date: "Nov 2022",
+      publication: "Oracle Developers (Medium)",
+      category: "medium",
+      isExternal: true,
+      summary:
+        "Highlights from showcasing interactive, immersive developer demos at Oracle CloudWorld DevNucleus.",
+    },
+    {
+      title: "40th Anniversary Tron Day — Metaverse Room on OCI",
+      url: "https://medium.com/oracledevs/40th-anniversary-tron-day-metaverse-room-on-oci-fb24a3200fc7",
+      date: "Jul 2022",
+      publication: "Oracle Developers (Medium)",
+      category: "medium",
+      isExternal: true,
+      summary:
+        "Building and hosting a WebGL/A-Frame interactive metaverse experience on Oracle Cloud Infrastructure.",
+    },
+    {
+      title: "Oracle joins Blender Family",
+      url: "https://wspluta.medium.com/oracle-joins-blender-family-15ba79f1f1a6",
+      date: "Mar 2022",
+      publication: "Medium",
+      category: "medium",
+      isExternal: true,
+      summary:
+        "Oracle joining the Blender Development Fund to support open-source 3D, rendering, and cloud creator ecosystems.",
+    },
+    {
+      title: "Converting non techie to VR",
+      url: "https://wspluta.medium.com/converting-non-techie-to-vr-2a35ce95e9c3",
+      date: "Feb 2021",
+      publication: "Medium",
+      category: "medium",
+      isExternal: true,
+      summary:
+        "First-principles walkthrough introducing non-technical users to spatial computing and VR.",
+    },
+  ],
+  videos: [
+    {
+      id: "JmC63IGMMIg",
+      title: "Oracle Code Assist — Build Applications Faster with AI",
+      channel: "Oracle Developers",
+      date: "Sep 2024",
+      tag: "AI Developer Tools",
+      url: "https://www.youtube.com/watch?v=JmC63IGMMIg&list=PLOWlEYxMeTJIV6b9arawV7gg7YHWdTIr8",
+    },
+    {
+      id: "Giv4w4a1vM8",
+      title: "Oracle CloudWorld — Can You Beat Max Verstappen? (#beatmaxv)",
+      channel: "Oracle Developers",
+      date: "Oct 2022",
+      tag: "Red Bull Racing",
+      url: "https://www.youtube.com/watch?v=Giv4w4a1vM8&list=PLOWlEYxMeTJIV6b9arawV7gg7YHWdTIr8",
+    },
+    {
+      id: "jFegKAyWlDw",
+      title: "From Monolith to Microservice: An OCI App Modernization Adventure",
+      channel: "Oracle Developers",
+      date: "Jan 2024",
+      tag: "Cloud Native",
+      url: "https://www.youtube.com/watch?v=jFegKAyWlDw&list=PLOWlEYxMeTJIV6b9arawV7gg7YHWdTIr8",
+    },
+    {
+      id: "6VSTHec54cQ",
+      title: "Cloud Coaching — Speed Up Your Release Cycle with DevOps & Kubernetes",
+      channel: "Oracle Developers",
+      date: "Jan 2024",
+      tag: "Kubernetes & DevOps",
+      url: "https://www.youtube.com/watch?v=6VSTHec54cQ&list=PLOWlEYxMeTJIV6b9arawV7gg7YHWdTIr8",
+    },
+    {
+      id: "2-mtn02jsI8",
+      title: "Survival Game Demo (Real-Time 3D)",
+      channel: "WS Pluta",
+      date: "Sep 2024",
+      tag: "Real-Time 3D",
+      url: "https://www.youtube.com/watch?v=2-mtn02jsI8&list=PLOWlEYxMeTJIV6b9arawV7gg7YHWdTIr8",
+    },
+    {
+      id: "J75lAPmrElY",
+      title: "CaveRender UE5",
+      channel: "WS Pluta",
+      date: "Sep 2022",
+      tag: "Unreal Engine 5",
+      url: "https://www.youtube.com/watch?v=J75lAPmrElY&list=PLOWlEYxMeTJIV6b9arawV7gg7YHWdTIr8",
     },
   ],
   timeline: [
