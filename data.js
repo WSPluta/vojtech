@@ -123,20 +123,20 @@ window.PORTFOLIO_DATA = {
         "Infrastructure-as-code Terraform automation for provisioning GPU virtual machines and deploying LLM inference stacks on OCI.",
     },
     {
-      name: "oracle-devrel/oci-rag-vectordb",
-      url: "https://github.com/oracle-devrel/oci-rag-vectordb",
-      stars: "34 ★ · 14 forks",
-      tags: ["Vector Search", "RAG", "Real-Time"],
+      name: "oracle-devrel/oci-jet-garage-clock",
+      url: "https://github.com/oracle-devrel/oci-jet-garage-clock",
+      stars: "7 ★ · 6 forks · Red Bull Trackside",
+      tags: ["Red Bull Racing", "TypeScript", "Preact / JET", "OCI Containers"],
       description:
-        "Production retrieval-augmented generation architecture tapping real-time enterprise data with vector search.",
+        "Preact and Oracle JET TypeScript garage clock deployed via Docker to OCI Container Instances—used live by Oracle Red Bull Racing in their trackside garage.",
     },
     {
-      name: "oracle-devrel/redbull-analytics-hol",
-      url: "https://github.com/oracle-devrel/redbull-analytics-hol",
-      stars: "95 ★ · 61 forks",
-      tags: ["Partnership", "ML Workshop", "Red Bull Racing"],
+      name: "oracle-devrel/save-the-wildlife",
+      url: "https://github.com/oracle-devrel/save-the-wildlife",
+      stars: "5 ★ · 64 forks",
+      tags: ["Three.js", "Kubernetes", "Terraform", "Coherence / Redis"],
       description:
-        "Joint Oracle & Red Bull Racing hands-on machine learning lab turning marquee technical partnerships into developer adoption.",
+        "Multiplayer Three.js cloud-native modernization workshop taking an app from Terraform VMs and Docker to Kubernetes with CI/CD, Kustomize, Coherence, and Redis for in-memory concurrency.",
     },
   ],
   articles: [
