@@ -4,6 +4,7 @@ window.PORTFOLIO_DATA = {
     role: "AI Ecosystem & Technical GTM Leader",
     location: "Vevey / Zurich, Switzerland",
     email: "wspluta@gmail.com",
+    cvUrl: "./Wojciech_Pluta_CV.pdf",
     linkedin: "https://www.linkedin.com/in/wspluta/",
     github: "https://github.com/WSPluta",
     oracleOrg: "https://github.com/oracle-devrel",
@@ -16,35 +17,47 @@ window.PORTFOLIO_DATA = {
   },
   metrics: [
     {
-      id: "hub-stars",
-      value: "4,509 ★",
-      label: "Oracle AI Developer Hub",
-      detail: "860 forks · flagship AI & agent repo",
+      id: "awareness-views",
+      value: "8.4M+",
+      label: "Developer Awareness Views",
+      detail: "280% of 3M target · YouTube, GitHub, Blogs & AI",
     },
     {
-      id: "org-scale",
-      value: "317",
-      label: "oracle-devrel Repos",
-      detail: "1,135 org followers · developer platform",
+      id: "llm-sov",
+      value: "2% → 13%",
+      label: "LLM Share of Voice",
+      detail: "6.5× AI discoverability lift (130% of target)",
     },
     {
       id: "dev-reach",
       value: "16,037",
       label: "Developers Enabled",
-      detail: "vs. 5,000 target across 18 initiatives",
+      detail: "321% of 5,000 target across 18 initiatives",
     },
     {
-      id: "team-growth",
-      value: "3 → 11",
-      label: "Org Scaled · 17+ Yrs",
-      detail: "Enterprise architecture, presales & AI",
+      id: "hub-stars",
+      value: "4,509 ★",
+      label: "Oracle AI Developer Hub",
+      detail: "860 forks · 317 oracle-devrel repos · 1,135 followers",
+    },
+    {
+      id: "ai-solutions",
+      value: "80+",
+      label: "AI Solutions Shipped",
+      detail: "100K+ Hub views · customer-grounded architectures",
+    },
+    {
+      id: "kubecon-reach",
+      value: "14K+",
+      label: "KubeCon Keynote Reach",
+      detail: "+25-pt feedback lift (50% → 75%) · Red Bull Racing",
     },
   ],
   featuredLead: {
     eyebrow: "Flagship Ecosystem & Platform Ownership",
-    title: "Oracle Build & Oracle AI Developer Hub",
+    title: "Oracle Build, AI Solutions Hub & Oracle AI Developer Hub",
     summary:
-      "Lead the team that built oracle.com/build, the Oracle AI Developer Hub on GitHub, Oracle Developers YouTube, and the developer blog—turning AI Database, retrieval, agent memory, and GPU infrastructure into runnable reference architectures.",
+      "Lead the team (scaled 3 → 11 roles) owning oracle.com/build, the oracle-devrel GitHub org (317 repos), Oracle AI Developer Hub (4,509 ★), Oracle AI Solutions Hub (80+ customer-grounded solutions), Oracle Developers YouTube (100K+ subscribers), and developer blog—delivering 8.4M awareness views, 2% → 13% LLM Share of Voice, and 16,037 enabled developers.",
     links: [
       {
         label: "oracle-ai-developer-hub",
@@ -65,6 +78,50 @@ window.PORTFOLIO_DATA = {
       },
     ],
   },
+  impactPrograms: [
+    {
+      tag: "Platform & Org Scale",
+      title: "Oracle Build & AI Developer Hub",
+      summary:
+        "Scaled the AI technical marketing org from 3 to 11 roles and executed a < 6-month reset to an OKR-driven, code-first operating model with KPI dashboards, GitHub governance, and OCI cost controls.",
+      metrics: ["3 → 11 Roles", "4,509 ★ · 860 Forks", "60K langchain-oracledb"],
+    },
+    {
+      tag: "AI Discovery & Enablement",
+      title: "LLM Visibility & Developer Enablement Engine",
+      summary:
+        "Lifted Oracle AI Database LLM Share of Voice 6.5× through LLM-ready technical guides and syndication across GitHub, YouTube (100K+ subs), Oracle Blogs, The New Stack, DataCamp, and DeepLearning.AI.",
+      metrics: ["2% → 13% LLM SoV", "8.4M Views (280%)", "16,037 Devs (321%)"],
+    },
+    {
+      tag: "0 → 1 Architecture Hub",
+      title: "Oracle AI Solutions Hub (0 → 80+ Architectures)",
+      summary:
+        "Turned a stalled internal concept into a flagship enterprise resource of 80+ customer-grounded AI solutions backed by Slack/JIRA intake, automated OKE deployment, and ROI scorecards powering sales plays.",
+      metrics: ["80+ AI Solutions", "100K+ Hub Views", "Automated OKE Deploy"],
+    },
+    {
+      tag: "0 → 1 Product Genesis",
+      title: "Oracle Code Assist — Prototype to Keynote",
+      summary:
+        "Built the CloudWorld code-generation prototype from ambiguous early inputs that sparked Oracle Code Assist, shaped its launch narrative across Java, SuiteScript, and PL/SQL, and earned NetSuite SuiteWorld keynote visibility.",
+      metrics: ["CloudWorld Genesis", "SuiteWorld Keynote", "100K+ YT Channel"],
+    },
+    {
+      tag: "Marquee Partnerships",
+      title: "Oracle Red Bull Racing & Global Experiential GTM",
+      summary:
+        "Partnered with Red Bull Racing and engineering executives on KubeCon keynotes, co-created the Max Verstappen Virtual Laps series, built the trackside Garage Clock, and scaled AI Foosball Agentic demos globally.",
+      metrics: ["14K+ KubeCon (+25 pts)", "595K+ Video Views", "15+ Global Hubs"],
+    },
+    {
+      tag: "Presales & Innovation",
+      title: "Enterprise Presales, Competitive Wins & XR Lab",
+      summary:
+        "Led technical discovery and executive value cases across tier-1 UK banking, aviation, retail, and public-sector evaluations, while founding a cross-LoB virtual XR Lab advancing prototypes to Gartner Magic Quadrant.",
+      metrics: ["$300K Renewal Win", "30+ Global XR Demos", "100% C-Level Conv."],
+    },
+  ],
   featuredSolutions: [
     {
       tag: "Inference · NVIDIA NIM",
@@ -439,9 +496,10 @@ window.PORTFOLIO_DATA = {
       company: "Oracle",
       role: "Director, AI Technical Product Marketing",
       highlights: [
-        "Lead the team behind oracle.com/build, the oracle-devrel GitHub org (317 repos), Oracle AI Developer Hub (4.5k+ ★), Oracle Developers YouTube, and developer blog.",
-        "Scaled the organization from 3 to 11 roles and drove 18 initiatives enabling 16,037 developers against a target of 5,000.",
-        "Partner with Product, Engineering, Sales, and ecosystem partners to turn AI Database, GPU/NIM inference, RAG, and agent memory into runnable solutions.",
+        "Own oracle.com/build, oracle-devrel GitHub org (317 repos, 1,135 followers), Oracle AI Developer Hub (4,509 ★, 860 forks), Oracle Developers YouTube (100K+ subs), and developer blog; scaled team from 3 to 11 roles in < 6 months with an OKR-driven operating system, KPI dashboards, GitHub governance, and OCI cost controls.",
+        "Grew AI developer awareness views from 1.12M to 8.4M YTD (280% of 3M target), lifted Oracle AI Database LLM Share of Voice 6.5× (2% → 13%, 130% of target), enabled 16,037 developers across 18 initiatives (321% of 5K target), and grew langchain-oracledb from 849 to 60,000 downloads.",
+        "Scaled Oracle AI Solutions Hub from stalled concept to 80+ customer-grounded architectures (100K+ views); built the CloudWorld code-gen prototype sparking Oracle Code Assist and shaped its launch narrative into NetSuite SuiteWorld's keynote.",
+        "Partnered with Oracle Red Bull Racing and engineering executives on KubeCon keynotes (14,000+ attendees, +25-pt feedback surge from 50% to 75%), rolled out the AI Foosball Agentic AI demo globally (KubeCon, OCWT Singapore, GITEX Africa), and spoke at AI Engineer & DevTours Berlin.",
       ],
     },
     {
@@ -450,8 +508,8 @@ window.PORTFOLIO_DATA = {
       company: "Oracle",
       role: "Developer Relations Lead, OCI Application Development",
       highlights: [
-        "Built the Oracle AI Solutions page featuring 50+ proof-of-concept architectures grounded in real customer implementations.",
-        "Led developer enablement for OCI application development, building cloud-native and AI demos and feeding developer requirements directly into Product planning.",
+        "Co-created the Oracle Red Bull Racing Virtual Laps YouTube series featuring Max Verstappen (595,000+ views across 4 GP episodes), built the live trackside Garage Clock (OCI Container Instances), and rolled out experiential demos across 15+ global Innovation Hubs.",
+        "Architected Oracle's 6-stage Developer Journey blueprint across Java, CloudNative, and Autonomous DB; delivered global Cloud Coaching webinars (38%–39% live show rate vs. 30% target), built save-the-wildlife (64 forks, enterprise customer deployed), and keynoted DevLive London.",
       ],
     },
     {
@@ -460,7 +518,8 @@ window.PORTFOLIO_DATA = {
       company: "Oracle",
       role: "Principal Solutions Engineer",
       highlights: [
-        "Led technical discovery, solution architecture, and executive trade-off briefings across multimillion-dollar enterprise SaaS and cloud evaluations.",
+        "Led technical discovery, solution architecture, and executive value briefings across tier-1 UK banking, aviation, retail, and public-sector evaluations—delivering ~$400K FY20 ARR and defending a $300K competitive renewal against a planned Microsoft migration.",
+        "Founded and led a cross-LoB virtual XR Lab delivering 30+ global customer demos (5 months ahead of target), built custom JavaScript/CPQ AR configurators, and advanced XR showcases into Industry Analyst and Gartner Magic Quadrant briefings.",
       ],
     },
     {
@@ -469,7 +528,8 @@ window.PORTFOLIO_DATA = {
       company: "Oracle",
       role: "Senior Solutions Consultant",
       highlights: [
-        "Guided enterprise customers through SaaS modernization, workflow design, and platform capability mapping.",
+        "Achieved 100% conversion from C-level co-innovation pitches to customer workshops; named Emerging Tech EMEA Champion and co-developed the Oracle AR Accelerator for CX with US HQ Product Management.",
+        "Onboarded partner startups into the EMEA ecosystem and mentored 4 interns to deliver aviation and hospitality trade-show assets.",
       ],
     },
     {
@@ -478,7 +538,16 @@ window.PORTFOLIO_DATA = {
       company: "Nestlé Professional",
       role: "Application Architect",
       highlights: [
-        "Designed and delivered an enterprise business intelligence platform while coordinating external agencies and systems integrators.",
+        "Designed and delivered an enterprise business intelligence platform, coordinated external agencies and systems integrators, and helped shape a global customer lifecycle program across processes and systems.",
+      ],
+    },
+    {
+      period: "May 2012 – Mar 2014",
+      location: "United Kingdom",
+      company: "Nestlé",
+      role: "CRM Prospects and Leads Analyst",
+      highlights: [
+        "Supported enterprise CRM adoption, prospect/lead data flows, and cross-functional stakeholder integration across business units.",
       ],
     },
   ],

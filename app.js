@@ -92,6 +92,25 @@
     }
   }
 
+  function renderImpactPrograms() {
+    const grid = document.getElementById("impact-grid");
+    if (!grid || !Array.isArray(data.impactPrograms)) return;
+    grid.replaceChildren();
+    data.impactPrograms.forEach((item) => {
+      const card = el("article", "impact-card");
+      const top = el("div", "impact-top");
+      top.append(
+        el("span", "solution-tag", item.tag),
+        el("h3", "", item.title),
+        el("p", "", item.summary)
+      );
+      const pills = el("ul", "impact-metric-row");
+      (item.metrics || []).forEach((m) => pills.appendChild(el("li", "impact-pill", m)));
+      card.append(top, pills);
+      grid.appendChild(card);
+    });
+  }
+
   function renderRepositories() {
     const grid = document.getElementById("repo-grid");
     if (!grid) return;
@@ -111,6 +130,8 @@
       const body = el("div");
       body.append(top, desc);
       body.style.display = "grid";
+      body.style.gridTemplateColumns = "minmax(0, 1fr)";
+      body.style.minWidth = "0";
       body.style.gap = "0.75rem";
       card.append(body, tags);
       grid.appendChild(card);
@@ -289,7 +310,7 @@
         const metricDet = document.getElementById("detail-hub-stars");
         const repoStat = document.getElementById("repo-stat-hub");
         if (metricVal) metricVal.textContent = `${stars} ★`;
-        if (metricDet) metricDet.textContent = `${forks} forks · flagship AI & agent repo`;
+        if (metricDet) metricDet.textContent = `${forks} forks · 317 oracle-devrel repos · 1,135 followers`;
         if (repoStat) repoStat.textContent = `${stars} ★ · ${forks} forks`;
       })
       .catch(() => {});
@@ -298,6 +319,7 @@
   initTheme();
   renderMetrics();
   renderFeatured();
+  renderImpactPrograms();
   renderRepositories();
   renderFeaturedReel();
   renderVideos();
